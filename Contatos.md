@@ -6,6 +6,6 @@ About.me: [https://about.me/brunofscontato](https://about.me/brunofscontato) <br
 Google Plus: [https://plus.google.com/u/0/collection/YIFpEE](https://plus.google.com/u/0/collection/YIFpEE)<br/>
 Youtube:[https://youtu.be/ePRlHx_Cg28](https://youtu.be/ePRlHx_Cg28) <br/>
 Github:[https://github.com/BrunoSantoscontato/Tribulus-Terrestris/wiki/Contatos](https://github.com/BrunoSantoscontato/Tribulus-Terrestris/wiki/Contatos) <br/>
-tumblr:[https://www.tumblr.com/blog/brunofsocontato](https://www.tumblr.com/blog/brunofsocontato) <br/>
+tumblr:[https://brunofsocontato.tumblr.com/](https://brunofsocontato.tumblr.com/) <br/>
 Flickr: [https://www.flickr.com/photos/159793204@N04/37314139521/in/dateposted-public/](https://www.flickr.com/photos/159793204@N04/37314139521/in/dateposted-public/)<br/>
 Pintrest: [https://br.pinterest.com/pin/690598924081817194/](https://br.pinterest.com/pin/690598924081817194/)<br/>
